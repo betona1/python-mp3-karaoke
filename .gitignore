@@ -1,0 +1,28 @@
+# 빌드/임시
+build/
+dist/
+__pycache__/
+*.spec
+*.pyc
+*.bak
+*log.txt
+sync_log.txt
+whisper_error.log
+test_log.txt
+whisper_result.json
+whisper_large.json
+
+# 제출용 zip
+*.zip
+
+# 음원/영상 파일 (저작권 + 용량)
+*.mp3
+*.wav
+*.mp4
+*.flac
+*.aac
+*.ogg
+*.m4a
+
+# 캡처/이미지(과제 결과 PNG는 제외)
+파이썬과제_실행결과.png

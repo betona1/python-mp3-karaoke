@@ -1,0 +1,60 @@
+[Script Info]
+Title: Golden Karaoke
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans CJK KR Bold,72,&H0047E0FD,&H000000FF,&H00000000,&H80000000,1,0,0,0,100,100,2,0,1,4,2,2,40,40,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:17.05,0:00:19.18,Default,,0,0,0,,I was a ghost， I was alone
+Dialogue: 0,0:00:19.23,0:00:24.37,Default,,0,0,0,,어두워진 앞길 속에 (ah)
+Dialogue: 0,0:00:24.42,0:00:28.59,Default,,0,0,0,,Given the throne， I didn't know how to believe
+Dialogue: 0,0:00:28.64,0:00:31.45,Default,,0,0,0,,I was the queen that I'm meant to be (ah)
+Dialogue: 0,0:00:31.50,0:00:35.45,Default,,0,0,0,,I lived two lives， tried to play both sides
+Dialogue: 0,0:00:35.50,0:00:39.66,Default,,0,0,0,,But I couldn't find my own place (oh， oh)
+Dialogue: 0,0:00:39.71,0:00:43.37,Default,,0,0,0,,Called a problem child， 'cause I got too wild
+Dialogue: 0,0:00:43.42,0:00:47.48,Default,,0,0,0,,But now that's how I'm gettin' paid， 끝없이 on stage
+Dialogue: 0,0:00:47.53,0:00:51.54,Default,,0,0,0,,I'm done hidin'， now I'm shinin'
+Dialogue: 0,0:00:51.59,0:00:55.13,Default,,0,0,0,,Like I'm born to be
+Dialogue: 0,0:00:55.18,0:00:59.22,Default,,0,0,0,,We dreamin' hard， we came so far
+Dialogue: 0,0:00:59.27,0:01:02.20,Default,,0,0,0,,Now I believe
+Dialogue: 0,0:01:02.25,0:01:06.15,Default,,0,0,0,,We're goin' up， up， up， it's our moment
+Dialogue: 0,0:01:06.20,0:01:08.18,Default,,0,0,0,,You know together we're glowin'
+Dialogue: 0,0:01:08.23,0:01:10.19,Default,,0,0,0,,Gonna be， gonna be golden
+Dialogue: 0,0:01:10.24,0:01:14.11,Default,,0,0,0,,Oh， up， up， up with our voices
+Dialogue: 0,0:01:14.16,0:01:15.64,Default,,0,0,0,,영원히 깨질 수 없는
+Dialogue: 0,0:01:15.69,0:01:17.13,Default,,0,0,0,,Gonna be， gonna be golden
+Dialogue: 0,0:01:17.18,0:01:21.95,Default,,0,0,0,,Oh， I'm done hidin'， now I'm shinin'
+Dialogue: 0,0:01:22.00,0:01:25.74,Default,,0,0,0,,Like I'm born to be
+Dialogue: 0,0:01:25.79,0:01:29.71,Default,,0,0,0,,Oh， our time， no fears， no lies
+Dialogue: 0,0:01:29.76,0:01:35.39,Default,,0,0,0,,That's who we're born to be
+Dialogue: 0,0:01:35.44,0:01:39.74,Default,,0,0,0,,Waited so long to break these walls down
+Dialogue: 0,0:01:39.79,0:01:43.64,Default,,0,0,0,,To wake up and feel like me
+Dialogue: 0,0:01:43.69,0:01:47.08,Default,,0,0,0,,Put these patterns all in the past now
+Dialogue: 0,0:01:47.13,0:01:51.85,Default,,0,0,0,,And finally live like the girl they all see
+Dialogue: 0,0:01:51.90,0:01:55.91,Default,,0,0,0,,No more hidin'， I'll be shinin'
+Dialogue: 0,0:01:55.96,0:01:59.64,Default,,0,0,0,,Like I'm born to be
+Dialogue: 0,0:01:59.69,0:02:03.82,Default,,0,0,0,,'Cause we are hunters， voices strong
+Dialogue: 0,0:02:03.87,0:02:06.94,Default,,0,0,0,,And I know I believe
+Dialogue: 0,0:02:06.99,0:02:10.99,Default,,0,0,0,,We're goin' up， up， up， it's our moment
+Dialogue: 0,0:02:11.04,0:02:12.95,Default,,0,0,0,,You know together we're glowin'
+Dialogue: 0,0:02:13.00,0:02:14.86,Default,,0,0,0,,Gonna be， gonna be golden
+Dialogue: 0,0:02:14.91,0:02:18.84,Default,,0,0,0,,Oh， up， up， up with our voices
+Dialogue: 0,0:02:18.89,0:02:20.77,Default,,0,0,0,,영원히 깨질 수 없는
+Dialogue: 0,0:02:20.82,0:02:23.37,Default,,0,0,0,,Gonna be， gonna be golden
+Dialogue: 0,0:02:23.42,0:02:27.65,Default,,0,0,0,,Oh， I'm done hidin'， now I'm shinin'
+Dialogue: 0,0:02:27.70,0:02:31.48,Default,,0,0,0,,Like I'm born to be
+Dialogue: 0,0:02:31.53,0:02:35.90,Default,,0,0,0,,Oh， our time， no fears， no lies
+Dialogue: 0,0:02:35.95,0:02:38.95,Default,,0,0,0,,That's who we're born to be
+Dialogue: 0,0:02:39.00,0:02:41.57,Default,,0,0,0,,You know we're gonna be， gonna be golden (oh)
+Dialogue: 0,0:02:41.62,0:02:43.57,Default,,0,0,0,,We're gonna be， gonna be - (oh)
+Dialogue: 0,0:02:43.62,0:02:45.40,Default,,0,0,0,,Born to be， born to be glowin' (oh)
+Dialogue: 0,0:02:45.45,0:02:47.17,Default,,0,0,0,,밝게 빛나는 우린
+Dialogue: 0,0:02:47.22,0:02:51.21,Default,,0,0,0,,You know that it's our time， no fears， no lies (oh， oh)
+Dialogue: 0,0:02:51.26,0:02:56.26,Default,,0,0,0,,That's who we're born to be
